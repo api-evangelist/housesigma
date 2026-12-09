@@ -90,36 +90,43 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Housesigma Agentic Access](https://apis.io/agentic-access/housesigma/housesigma-agentic-access/)
+- [HouseSigma Agentic Access](https://apis.io/agentic-access/housesigma/housesigma-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Housesigma Context](https://apis.io/jsonld/housesigma/housesigma-context/)
 
 #### Examples (5)
 
 Example requests and responses.
 
-- [Housesigma Blog Content Error 400 Rest_Invalid_Param](https://apis.io/examples/housesigma/housesigma-blog-content-error-400-rest_invalid_param/)
-- [Housesigma Blog Content Error 401 Rest_Forbidden](https://apis.io/examples/housesigma/housesigma-blog-content-error-401-rest_forbidden/)
-- [Housesigma Blog Content Error 404 Rest_Post_Invalid_Id](https://apis.io/examples/housesigma/housesigma-blog-content-error-404-rest_post_invalid_id/)
-- [Housesigma Blog Content Getoembed 200](https://apis.io/examples/housesigma/housesigma-blog-content-getOembed-200/)
-- [Housesigma Blog Content Listtaxonomies 200](https://apis.io/examples/housesigma/housesigma-blog-content-listTaxonomies-200/)
+- [HouseSigma Blog Content Error 400 Rest_Invalid_Param](https://apis.io/examples/housesigma/housesigma-blog-content-error-400-rest_invalid_param/)
+- [HouseSigma Blog Content Error 401 Rest_Forbidden](https://apis.io/examples/housesigma/housesigma-blog-content-error-401-rest_forbidden/)
+- [HouseSigma Blog Content Error 404 Rest_Post_Invalid_Id](https://apis.io/examples/housesigma/housesigma-blog-content-error-404-rest_post_invalid_id/)
+- [HouseSigma Blog Content Getoembed 200](https://apis.io/examples/housesigma/housesigma-blog-content-getOembed-200/)
+- [HouseSigma Blog Content Listtaxonomies 200](https://apis.io/examples/housesigma/housesigma-blog-content-listTaxonomies-200/)
 
-#### Collections (1)
+#### Governance rules (1)
 
-Postman and Open Collection request collections.
+Spectral rulesets for the provider's contracts.
 
-- [Moved to /providers/housesigma/](https://apis.io/collections/housesigma/open-housesigma-blog-content/)
+- [HouseSigma API Rules](https://apis.io/rules/housesigma/housesigma-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Housesigma Authentication](https://apis.io/security/housesigma/housesigma-authentication/)
-- [Housesigma Domain Security](https://apis.io/security/housesigma/housesigma-domain-security/)
+- [HouseSigma Authentication](https://apis.io/security/housesigma/housesigma-authentication/)
+- [HouseSigma Domain Security](https://apis.io/security/housesigma/housesigma-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://housesigma.com/)
+- [Documentation](https://help.housesigma.com/)
 - [Support](https://housesigma.com/blog-en/contact-us/)
 - [Blog](https://housesigma.com/blog-en/)
 - [Terms of service](https://housesigma.com/blog-en/2018/04/25/terms-of-use/)
@@ -128,18 +135,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 22.5** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 6.5 |
+| Contract quality | 7.8 |
 | Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 30.4 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
-**Agent readiness 9.4** — agent-aware
+**Agent readiness 9.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -162,8 +169,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/housesigma/](https://apis.io/providers/housesigma/).
 
